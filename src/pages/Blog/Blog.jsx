@@ -35,7 +35,7 @@ const blogPosts = [
     metaTitle: 'Medical Courses After 12th in Himachal: Nursing, BAMS and More',
     metaDescription: 'Exploring medical courses after 12th in Himachal? Compare BSc Nursing, BAMS, pharmacy and allied health careers by eligibility, duration, entrance exams and job scope.',
     excerpt: 'Exploring medical courses after 12th in Himachal? Compare BSc Nursing, BAMS, pharmacy and allied health careers by eligibility, duration, entrance exams and job scope.',
-    img: '/How to Choose the Right Healthcare Course After 12th.png',
+    img: '/Medical Courses After 12th in Himachal Choosing the Right Healthcare Career Beyond MBBS.png',
     sections: [
       {
         heading: null,
