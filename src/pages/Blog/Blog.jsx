@@ -92,7 +92,7 @@ const blogPosts = [
     metaTitle: 'BSc Nursing Admission in Nalagarh: Eligibility, Exam and Steps',
     metaDescription: 'Planning BSc nursing admission in Nalagarh? Learn the eligibility, AMRU entrance process, documents, key dates and how to choose the right nursing college in Himachal.',
     excerpt: 'Planning BSc nursing admission in Nalagarh? Learn the eligibility, AMRU entrance process, documents, key dates and how to choose the right nursing college in Himachal.',
-    img: '/BScNursingCollege.png',
+    img: '/BSc Nursing Admission in Nalagarh A Step-by-Step Guide for Students and Parents.png',
     sections: [
       {
         heading: null,
